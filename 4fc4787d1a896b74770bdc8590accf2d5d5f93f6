@@ -1,0 +1,1 @@
+Propagates the magiconair/properties runtime dependency through every Go module that consumes the locally replaced runtime module. This is required for per-module lint/type-checking under the repository multi-module layout; changes are limited to indirect requirements and checksum entries.
